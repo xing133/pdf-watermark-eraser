@@ -115,17 +115,7 @@ python3 remove_watermark.py document.pdf -o clean.pdf \
 | `--sample-pages` | 分析采样页数 | 20 |
 | `-y, --yes` | 跳过确认，自动执行 | False |
 
-## 📁 项目文件
 
-```
-.
-├── remove_watermark.py          # 主工具脚本
-├── README.md                    # 使用说明（本文件）
-├── INVESTIGATION_REPORT.md      # 技术调查报告
-├── mpp.pdf                      # 示例PDF（原始，带水印）
-├── mpp_clean.pdf                # 示例PDF（已清理）
-└── mpp_for_rag.txt              # 纯文本提取版（旧方案，供参考）
-```
 
 ## 💡 常见问题
 
@@ -178,7 +168,6 @@ python3 remove_watermark.py your.pdf -o output.pdf \
 
 ## 🔬 技术原理
 
-详见 [INVESTIGATION_REPORT.md](INVESTIGATION_REPORT.md)
 
 **核心技术：**
 - **pikepdf**：底层PDF对象操作
@@ -209,7 +198,7 @@ for 每个流位置:
 
 ## 🤝 关于
 
-**作者：** Claude Code
+**作者：** GengXinyuan
 **日期：** 2025-11-27
 **版本：** 1.0
 
@@ -229,6 +218,5 @@ for 每个流位置:
 
 ## 🔗 相关链接
 
-- [技术调查报告](INVESTIGATION_REPORT.md) - 详细的技术分析过程
 - [pikepdf文档](https://pikepdf.readthedocs.io/) - 了解PDF对象操作
 - [PDF规范](https://pdfa.org/resource/pdf-specification-index/) - PDF格式详解
